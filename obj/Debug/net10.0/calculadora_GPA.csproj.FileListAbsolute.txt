@@ -1,0 +1,15 @@
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.AssemblyInfoInputs.cache
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.AssemblyInfo.cs
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.csproj.CoreCompileInputs.cache
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.sourcelink.json
+E:\C#\calculadora_GPA\bin\Debug\net10.0\calculadora_GPA.exe
+E:\C#\calculadora_GPA\bin\Debug\net10.0\calculadora_GPA.deps.json
+E:\C#\calculadora_GPA\bin\Debug\net10.0\calculadora_GPA.runtimeconfig.json
+E:\C#\calculadora_GPA\bin\Debug\net10.0\calculadora_GPA.dll
+E:\C#\calculadora_GPA\bin\Debug\net10.0\calculadora_GPA.pdb
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.dll
+E:\C#\calculadora_GPA\obj\Debug\net10.0\refint\calculadora_GPA.dll
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.pdb
+E:\C#\calculadora_GPA\obj\Debug\net10.0\calculadora_GPA.genruntimeconfig.cache
+E:\C#\calculadora_GPA\obj\Debug\net10.0\ref\calculadora_GPA.dll
